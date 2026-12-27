@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Strength Analyzer & Generator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Password Strength Analyzer & Generator</h1>
+
+    <label for="passwordInput">Password</label>
+    <div class="row">
+      <input id="passwordInput" type="password" placeholder="Enter or generate a password" autocomplete="off" />
+      <button id="toggleVisibility" type="button">Show</button>
+      <button id="copyBtn" type="button">Copy</button>
+    </div>
+
+    <div class="meter"><div id="meterBar"></div></div>
+    <p id="ratingText">Rating: -</p>
+    <p id="entropyText">Entropy: 0 bits</p>
+    <ul id="feedbackList"></ul>
+
+    <hr />
+
+    <h2>Generate Secure Password</h2>
+    <label for="lengthRange">Length: <span id="lengthValue">16</span></label>
+    <input id="lengthRange" type="range" min="8" max="64" value="16" />
+
+    <div class="checks">
+      <label><input type="checkbox" id="optLower" checked /> Lowercase</label>
+      <label><input type="checkbox" id="optUpper" checked /> Uppercase</label>
+      <label><input type="checkbox" id="optDigits" checked /> Digits</label>
+      <label><input type="checkbox" id="optSymbols" checked /> Symbols</label>
+    </div>
+
+    <button id="generateBtn" type="button" class="primary">Generate Password</button>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
